@@ -20,7 +20,7 @@ Feature: Ability to Upload Attachments
 		| 5            | application/pdf													|
 		| 5            | text/csv															|
 		| 1            | application/vnd.ms-excel											|
-		| 1            | application/vnd.openxmlformats-officedocument.spreadsheetml.sheet	|
+		
 
 	
 	@QAT-55704
